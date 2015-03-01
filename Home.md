@@ -1,11 +1,4 @@
-```
- __   __           ___      ___            ___                     _ __                  
- \ \ / /   ___    |_ _|    | _ \   ___    | _ \    ___    __ _    | __ \   ___     _ _  
-  \ V /   / _ \    | |     |  _/  |___|   |   /   / -_)  / _` |   | :__/  / -_)   | '_| 
-  _\_/_   \___/   |___|   _|_|_   _____   |_|_\   \___|  \__,_|   |_|     \___|   |_| \  
-_| """"|_|"""""|_|"""""|_| """ |_|     |_|"""""|_|"""""|_|"""""|_|"""""|_|"""""|_|"""""| 
-"`-0-0-'"`-1-0-'"`-0-1-'"`-0-0-'"`-0-0-'"`-0-1-'"`-1-1-'"`-1-0-'"`-0-1-'"`-0-1-'"`-0-0-' 
-```
+## REAPER
 
 The SIP Voice Quality Report Reaper sniffs RTCP and RTP packets and generates SIP PUBLISH messages with voice quality reports in accordance with [RFC6035](http://www.rfc-editor.org/rfc/rfc6035.txt)
 
